@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Резюме — Рей Батырхан</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#0ea5e9;--muted:#94a3b8;--glass:rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:linear-gradient(180deg,#071026 0%, #071827 100%);color:#e6eef8;-webkit-font-smoothing:antialiased}
+    .container{max-width:900px;margin:36px auto;padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;box-shadow:0 10px 30px rgba(2,6,23,0.6);display:grid;grid-template-columns:1fr 320px;gap:24px}
+    .header{display:flex;align-items:center;gap:16px}
+    .avatar{width:84px;height:84px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#082032}
+    h1{margin:0;font-size:22px}
+    .role{color:var(--accent);font-weight:600}
+    .contact{margin-top:8px;color:var(--muted);font-size:14px}
+    .section{background:var(--card);padding:18px;border-radius:10px;margin-bottom:16px}
+    .section h2{margin:0 0 10px 0;font-size:16px;color:#d9f3ff}
+    .muted{color:var(--muted);font-size:14px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:var(--glass);padding:6px 10px;border-radius:999px;font-size:13px;color:#cfe9ff}
+    .experience{display:flex;flex-direction:column;gap:12px}
+    .job{padding:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border-radius:8px}
+    .job .company{font-weight:700}
+    .project-link{display:inline-block;margin-top:8px;padding:8px 12px;border-radius:8px;background:rgba(14,165,233,0.12);color:var(--accent);text-decoration:none;border:1px solid rgba(14,165,233,0.12)}
+    .right-col{display:flex;flex-direction:column;gap:16px}
+    .meta{font-size:14px;color:var(--muted)}
+    .print-hide{display:inline-block}
+    @media (max-width:880px){.container{grid-template-columns:1fr; padding:18px}.right-col{order:2}.print-hide{display:none}}
+    /* print-friendly */
+    @media print{body{background:white;color:black} .container{box-shadow:none;background:white} .section{background:transparent} .avatar{background:#ddd;color:#222} .project-link{display:none}}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section>
+      <div class="header">
+        <div class="avatar">РБ</div>
+        <div>
+          <h1>Рей Батырхан <span class="role">— Специалист по авиабилетам / веб‑сервисам</span></h1>
+          <div class="contact muted">Email: <a href="mailto:rey05@gmail.com" style="color:inherit;text-decoration:underline;">rey05@gmail.com</a> · Телефон: +7 (778) 831‑11‑06 ·   Актау, Казахстан</div>
+        </div>
+      </div>
+
+      <div class="section" style="margin-top:16px">
+        <h2>Краткое резюме</h2>
+        <p class="muted">Я — практичный инженер/менеджер продукта с опытом разработки и поддержки сервиса по продаже авиабилетов. Занимаюсь улучшением пользовательского пути, интеграциями с API авиакомпаний и оптимизацией конверсии. Предпочитаю ясный код, метрики и быстрые эксперименты.</p>
+        <a class="project-link" href="https://batyrhan134.github.io/reyair/" target="_blank" rel="noopener">ReyAir — сайт авиабилетов</a>
+      </div>
+
+      <div class="section">
+        <h2>Опыт работы</h2>
+        <div class="experience">
+          <div class="job">
+            <div class="company">ReyAir (личный проект)</div>
+            <div class="meta">2023 — настоящее время · Владелец проекта / Full‑stack</div>
+            <p class="muted">Разработал одностраничный сервис для поиска и бронирования авиабилетов. Настроил интеграции с API, реализовал адаптивный UI и процесс оплаты. Увеличил конверсию при покупке на 14% за счёт упрощения формы и улучшения мобильного UX.</p>
+          </div>
+
+          <div class="job">
+            <div class="company">Онлайн‑агентство «SkyBooking»</div>
+            <div class="meta">2020 — 2022 · Инженер по продукту</div>
+            <p class="muted">Участвовал в проектировании бекенд‑сервисов, обработке расписаний и кеширования цен. Внедрил мониторинг SLA и автоматические тесты на ключевые сценарии покупки билета.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Проекты</h2>
+        <div class="job">
+          <div class="company">Модуль сравнения цен (Open Source)</div>
+          <div class="meta">2022</div>
+          <p class="muted">Умный агрегатор цен, который объединяет результаты нескольких провайдеров и ранжирует предложения по сумме времени в дороге и цене.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Образование</h2>
+        <p class="muted">Общеобразовательная средняя школа №17 ,г.Актау 2023</p>
+      </div>
+
+      <div class="section">
+        <h2>Дополнительная информация</h2>
+        <p class="muted">Готов к релокации. Свободно владею русским и английским. Люблю авиаперевозки и оптимизацию пользовательских сценариев.</p>
+      </div>
+    </section>
+
+    <aside class="right-col">
+      <div class="section">
+        <h2>Навыки</h2>
+        <div class="skills">
+          <span class="skill">Оформление авиабилетов, возвратов и обменов</span>
+          <span class="skill">Подбор оптимальных маршрутов и тарифов</span>
+          <span class="skill">Работа с чартерными рейсами и регулярными авиалиниями</span>
+          <span class="skill">Владение ПК и офисными программами</span>
+          <span class="skill">Продажа дополнительных услуг (страховка, багаж, места)</span>
+          <span class="skill">Оформление EMD (багаж, места, услуги)</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Контакты</h2>
+        <p class="muted">Веб: <a href="https://batyrhan134.github.io/reyair/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">batyrhan134.github.io/reyair</a></p>
+        <p class="muted">Email: rey05@gamil.com</p>
+        <p class="muted">Телефон: +7 (778) 831‑11‑06</p>
+      </div>
+
+      <div class="section">
+        <h2>Языки</h2>
+        <p class="muted">Русский — родной<br>Английский — Upper‑Intermediate</p>
+      </div>
+
+      <div class="section print-hide">
+        <h2>Скачать</h2>
+        <p class="muted">Нажмите <strong>Ctrl+P</strong> чтобы распечатать или сохранить PDF.</p>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
